@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>身心壓力與神經肌肉緊張自測 | Health Beauty Workshop</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+        }
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+        .option-card {
+            transition: all 0.2s ease;
+            border: 2px solid #e5e7eb;
+        }
+        .option-card:hover, .option-card.selected {
+            border-color: #7c3aed;
+            background-color: #f3e8ff;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="min-h-screen py-8 px-4 sm:px-6 lg:px-8 flex flex-col justify-between">
+
+    <div class="max-w-2xl mx-auto w-full">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <span class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-purple-700 uppercase bg-purple-100 rounded-full mb-3">Health Beauty Workshop</span>
+            <h1 class="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight mb-2">1 分鐘身心壓力與神經肌肉緊張自測</h1>
+            <p class="text-sm text-gray-600 mb-3">結合實證醫學與神經科學，只需 3 題快速評估你的交感神經與肌膜狀態</p>
+            
+            <!-- Evidence-based Trust Badge -->
+            <div class="inline-flex items-center space-x-2 bg-white/80 border border-purple-200 px-3 py-1.5 rounded-full text-xs text-purple-800 shadow-sm">
+                <span>🔬 參考 PSS / GAD-7 臨床指標及國際神經醫學文獻設計</span>
+            </div>
+        </div>
+
+        <!-- Quiz Container -->
+        <div id="quiz-card" class="glass-card rounded-2xl p-6 sm:p-8 mb-8">
+            <div id="progress-bar-container" class="w-full bg-gray-200 rounded-full h-2 mb-6">
+                <div id="progress-bar" class="bg-purple-600 h-2 rounded-full transition-all duration-300" style="width: 33.3%"></div>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="question-step" id="step-1">
+                <div class="flex items-center space-x-2 text-purple-600 font-semibold mb-2 text-sm">
+                    <span>Q1 / 自主神經與肌肉張力</span>
+                </div>
+                <h2 class="text-lg font-bold text-gray-800 mb-4">在過去一週，你是否經常感覺肩頸、腰背或下巴習慣性緊繃，甚至需要刻意提醒自己「放鬆肩膀」？</h2>
+                <div class="space-y-3">
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(1, 3, this)">
+                        <span class="font-bold text-purple-600">A.</span>
+                        <span class="text-gray-700 text-sm">幾乎每天都有，經常覺得肩頸像石塊一樣沉重</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(1, 2, this)">
+                        <span class="font-bold text-purple-600">B.</span>
+                        <span class="text-gray-700 text-sm">一週有 2–3 天，工作緊張時特別明顯</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(1, 1, this)">
+                        <span class="font-bold text-purple-600">C.</span>
+                        <span class="text-gray-700 text-sm">偶爾發生，經過休息能自覺放鬆</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(1, 0, this)">
+                        <span class="font-bold text-purple-600">D.</span>
+                        <span class="text-gray-700 text-sm">完全沒有，身體感覺非常輕鬆</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question-step hidden" id="step-2">
+                <div class="flex items-center space-x-2 text-purple-600 font-semibold mb-2 text-sm">
+                    <span>Q2 / 大腦神經抑制與睡眠修復</span>
+                </div>
+                <h2 class="text-lg font-bold text-gray-800 mb-4">當你夜晚躺在床上準備入睡時，你的大腦和身體狀況通常是？</h2>
+                <div class="space-y-3">
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(2, 3, this)">
+                        <span class="font-bold text-purple-600">A.</span>
+                        <span class="text-gray-700 text-sm">腦袋停不下來（大腦內建「思緒播客」），入睡困難或半夜容易驚醒</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(2, 2, this)">
+                        <span class="font-bold text-purple-600">B.</span>
+                        <span class="text-gray-700 text-sm">身體很累但心神不安，需要滑手機才能漸漸入睡</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(2, 1, this)">
+                        <span class="font-bold text-purple-600">C.</span>
+                        <span class="text-gray-700 text-sm">偶爾失眠，但大部分時間能順利入睡</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(2, 0, this)">
+                        <span class="font-bold text-purple-600">D.</span>
+                        <span class="text-gray-700 text-sm">倒頭大睡，且起床後感覺神清氣爽</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question-step hidden" id="step-3">
+                <div class="flex items-center space-x-2 text-purple-600 font-semibold mb-2 text-sm">
+                    <span>Q3 / 情緒調節與呼吸模式</span>
+                </div>
+                <h2 class="text-lg font-bold text-gray-800 mb-4">面對突發工作、繁瑣家務或壓力時，你是否曾留意到自己的呼吸狀態或情緒反應？</h2>
+                <div class="space-y-3">
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(3, 3, this)">
+                        <span class="font-bold text-purple-600">A.</span>
+                        <span class="text-gray-700 text-sm">習慣性淺胸式呼吸（甚至不自覺憋氣），且容易感到焦躁、心胸悶塞</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(3, 2, this)">
+                        <span class="font-bold text-purple-600">B.</span>
+                        <span class="text-gray-700 text-sm">容易感到疲累與情緒起伏，需要花一段時間才能平復</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(3, 1, this)">
+                        <span class="font-bold text-purple-600">C.</span>
+                        <span class="text-gray-700 text-sm">偶爾有壓力感，但能迅速調整心情</span>
+                    </div>
+                    <div class="option-card p-4 rounded-xl cursor-pointer flex items-start space-x-3" onclick="selectOption(3, 0, this)">
+                        <span class="font-bold text-purple-600">D.</span>
+                        <span class="text-gray-700 text-sm">能保持冷靜，情緒與呼吸皆穩定</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Result Section -->
+            <div id="result-section" class="hidden">
+                <div class="text-center mb-6">
+                    <p class="text-xs font-semibold text-purple-600 uppercase tracking-widest">您的身心分析報告</p>
+                    <h2 class="text-2xl font-bold text-gray-900 mt-1" id="result-title">分析中...</h2>
+                    <div class="inline-block bg-purple-100 text-purple-800 font-bold px-4 py-2 rounded-full text-sm mt-3">
+                        總得分：<span id="score-display">0</span> / 9
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 mb-6 text-sm text-gray-700 leading-relaxed" id="result-desc"></div>
+
+                <!-- Medical & Scientific Literature References -->
+                <div class="bg-white border border-gray-200 rounded-xl p-4 mb-6 shadow-sm">
+                    <details class="group">
+                        <summary class="flex justify-between items-center font-bold text-xs text-gray-700 cursor-pointer select-none">
+                            <span class="flex items-center text-purple-800"><span class="mr-1.5">📚</span> 本測驗醫學與科學參考依據 (Scientific References)</span>
+                            <span class="transition group-open:rotate-180 text-purple-600">▼</span>
+                        </summary>
+                        <div class="mt-3 pt-3 border-t border-gray-100 text-xs text-gray-600 space-y-2 leading-relaxed">
+                            <p><strong>1. 自主神經與肌膜張力：</strong><em>Schleip, R., et al. (2012). Fascia: The Tensional Network of the Human Body.</em> — 證實慢性壓力使交感神經過載，引致深層肌膜（Fascia）持續收縮與粘連。</p>
+                            <p><strong>2. 睡眠修復與神經抑制：</strong><em>McEwen, B. S. (1998). New England Journal of Medicine.</em> — 研究指出夜間高皮質醇會直接抑制迷走神經張力與大腦深層修復。</p>
+                            <p><strong>3. 呼吸模式與情緒調節：</strong><em>Gerritsen, R. J., et al. (2018). Frontiers in Human Neuroscience.</em> — 證實慢速橫膈膜呼吸能有效刺激迷走神經，平復情緒並降低焦慮。</p>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Video Testimonial Section -->
+                <div class="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-200 rounded-xl p-5 mb-6">
+                    <h3 class="font-bold text-purple-900 mb-2 text-base flex items-center">
+                        <span class="mr-2">🎥</span> 學員真實改變與成長見證
+                    </h3>
+                    <p class="text-xs text-gray-600 mb-3">看一看陪伴 Ada 導師學習多年的學員，如何透過正念普拉提改善痛症、睡眠與情緒管理：</p>
+                    <div class="video-container shadow-md mb-2">
+                        <iframe src="https://www.youtube.com/embed/2oOFHVzxpes?rel=0" title="Health Beauty Workshop 學員見證" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="text-right">
+                        <a href="https://youtu.be/2oOFHVzxpes" target="_blank" class="text-xs text-purple-700 hover:underline font-medium">
+                            ▶️ 如影片無法直接播放，請點此開啟 YouTube 觀看
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Instructor Info -->
+                <div class="border-t border-gray-200 pt-5 mb-6">
+                    <h3 class="font-bold text-gray-900 mb-2 text-base">專業導師團隊簡介</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed mb-3">
+                        <strong>Ada 導師</strong>｜Health Beauty Workshop 創辦人，具備 20 年健體與身心靈指導經驗。專注於「正念運動 × 神經肌肉重塑」，協助都市人從根源舒緩痛症與壓力。
+                    </p>
+                    <div class="text-xs text-purple-900 bg-purple-50 p-4 rounded-lg border border-purple-100 space-y-2 mb-4">
+                        <p class="font-bold border-b border-purple-200 pb-1 text-purple-800">🎖️ Ada 導師國際專業認證範疇：</p>
+                        <p>• <strong>Fitness 健體運動範疇：</strong>國際認證瑜伽及普拉提導師、Yoga Trapeze 筋膜懸吊、滾筒按摩與肌肉放鬆指導資格</p>
+                        <p>• <strong>Frequency & Energy 聲波與能量療癒範疇：</strong>BioSonics 音速聲波療法認證、頌缽與音叉頻率療癒師</p>
+                        <p>• <strong>Mindful 正念與身心靈範疇：</strong>靜觀（Mindfulness）引導師、運動心理學訓練、兒童運動與正念技巧指導</p>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex flex-wrap gap-2 text-xs font-medium">
+                        <a href="https://www.facebook.com/HealthBeautyWorkshop" target="_blank" class="flex items-center px-3 py-1.5 bg-blue-50 text-blue-700 rounded-lg border border-blue-200 hover:bg-blue-100 transition">
+                            <span class="mr-1">📘</span> Facebook 專頁
+                        </a>
+                        <a href="https://www.instagram.com/healthbeautyworkshop/" target="_blank" class="flex items-center px-3 py-1.5 bg-pink-50 text-pink-700 rounded-lg border border-pink-200 hover:bg-pink-100 transition">
+                            <span class="mr-1">📷</span> Instagram
+                        </a>
+                        <a href="https://www.youtube.com/@hbworkshop" target="_blank" class="flex items-center px-3 py-1.5 bg-red-50 text-red-700 rounded-lg border border-red-200 hover:bg-red-100 transition">
+                            <span class="mr-1">▶️</span> YouTube 頻道
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course Info -->
+                <div class="bg-purple-50 border border-purple-200 rounded-xl p-5 mb-6">
+                    <h3 class="font-bold text-purple-900 mb-2 text-base">專屬課程推薦：靜觀運動班系列</h3>
+                    <p class="text-xs text-gray-700 leading-relaxed mb-3">
+                        專為都市人打造的靜觀運動課程，涵蓋<strong>普拉提席上運動、滾筒按摩、Yoga Trapeze 及靜心伸展</strong>，助你精準放鬆深層肌膜、提升核心力量與改善睡眠品質！
+                    </p>
+                    <div class="text-xs bg-white p-3 rounded-lg border border-purple-100 text-gray-600 space-y-1">
+                        <p class="font-semibold text-purple-800">📅 荃灣區團體班時間表：</p>
+                        <p>• 星期一：小器材普拉提席上運動班 (20:15-21:15)</p>
+                        <p>• 星期三：普拉提席上+滾筒按摩 (18:45-19:45) | Yoga Trapeze+滾筒按摩 (20:00-21:15)</p>
+                        <p>• 星期四：伸展及普拉提席上 (18:30-19:30) | 小器材普拉提席上 (20:15-21:15)</p>
+                        <p>• 星期六：伸展及普拉提席上 (12:00-13:00) | 靜心伸展+滾筒按摩 (13:00-14:00)</p>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="text-center">
+                    <a id="whatsapp-btn" href="#" target="_blank" class="btn-whatsapp w-full block text-white font-bold py-3 px-6 rounded-xl text-center shadow-lg text-base">
+                        💬 立即透過 WhatsApp 諮詢 Ada 導師 / 預約課程
+                    </a>
+                    <p class="text-xs text-gray-500 mt-2">點擊將開啟 WhatsApp 直接發送訊息給 Ada 導師 (852 53462688)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center text-xs text-gray-500 space-y-1">
+            <p>© Health Beauty Workshop 健與美工作坊. All rights reserved.</p>
+            <p class="text-purple-600 font-medium">結合科學與正念 · 重塑身心平衡與健康</p>
+        </div>
+    </div>
+
+    <script>
+        let scores = [0, 0, 0];
+        const phone = "85253462688";
+        const defaultMsg = "你好 Ada 導師，我剛剛完成了【1 分鐘身心壓力自測】，想了解及預約【靜觀運動班系列課程】！";
+
+        function selectOption(step, score, element) {
+            scores[step - 1] = score;
+            const parent = element.parentElement;
+            parent.querySelectorAll('.option-card').forEach(opt => opt.classList.remove('selected'));
+            element.classList.add('selected');
+
+            setTimeout(() => {
+                if (step < 3) {
+                    document.getElementById(`step-${step}`).classList.add('hidden');
+                    document.getElementById(`step-${step + 1}`).classList.remove('hidden');
+                    document.getElementById('progress-bar').style.width = `${((step + 1) / 3) * 100}%`;
+                } else {
+                    showResults();
+                }
+            }, 300);
+        }
+
+        function showResults() {
+            document.getElementById('step-3').classList.add('hidden');
+            document.getElementById('progress-bar-container').classList.add('hidden');
+            document.getElementById('result-section').classList.remove('hidden');
+
+            const totalScore = scores.reduce((a, b) => a + b, 0);
+            document.getElementById('score-display').innerText = totalScore;
+
+            let title = "", desc = "";
+            if (totalScore >= 7) {
+                title = "重度神經緊繃與深層疲勞";
+                desc = "<strong>【醫學與科學分析】：</strong>您的交感神經處於慢性過載狀態，肌膜（Fascia）存在顯著粘連與張力過高現象。單靠靜止休息已難以誘發深層放鬆，建議透過滾筒筋膜放鬆與正念呼吸，重新建立神經肌肉的自主放鬆機制。";
+            } else if (totalScore >= 4) {
+                title = "中度亞健康與壓力累積";
+                desc = "<strong>【醫學與科學分析】：</strong>您的身體已發出慢性痛症與睡眠質量下降的預警信號，橫膈膜活動度與核心肌群協調性開始下降。建議參加規律的普拉提與伸展訓練，修復呼吸模式並提升身體覺察力。";
+            } else {
+                title = "身心狀態良好";
+                desc = "<strong>【醫學與科學分析】：</strong>您的神經系統與肌肉狀態保持得相當不錯！建議繼續維持良好的規律運動與正念習慣，持續保持身體彈性與心靈韌性。";
+            }
+
+            document.getElementById('result-title').innerText = title;
+            document.getElementById('result-desc').innerHTML = desc;
+
+            const encodedMsg = encodeURIComponent(`${defaultMsg}\n(我的自測總分：${totalScore}/9 - ${title})`);
+            document.getElementById('whatsapp-btn').href = `https://wa.me/${phone}?text=${encodedMsg}`;
+        }
+    </script>
+</body>
+</html>
