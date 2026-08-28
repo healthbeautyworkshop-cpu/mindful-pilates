@@ -8,10 +8,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <!-- Chosen Palette: Serene Harmony -->
-    <!-- Application Structure Plan: A single-page, thematic SPA design is used to transform the linear workshop outline into an explorable user journey. A sticky navigation bar allows users to jump to key sections: Instructor, Philosophy, Introduction, Practice, and Integration. This structure is chosen over a linear one because it respects the user's autonomy, allowing them to seek information based on their immediate interests (e.g., 'Who is the teacher?' vs. 'What exercises will we do?'). Interactive elements like clickable cards for philosophy quotes and tabbed sections for Pilates basics are used to break down information into digestible chunks, encouraging active engagement rather than passive reading. The flow guides the user from building trust (instructor), to understanding the 'why' (philosophy), the 'what' (basics), and finally the 'how' (practice and integration). -->
-    <!-- Visualization & Content Choices: Since the source material is qualitative, information is visualized through interactive layouts rather than data charts. 1) Instructor's Philosophy: Report Info -> 'My heartfelt words' quotes. Goal -> Inform/Engage. Viz Method -> Interactive HTML/CSS cards. Interaction -> Cards have a subtle hover effect and are laid out in a clean grid, drawing the eye to each distinct thought. Justification -> More visually appealing and less overwhelming than a long bulleted list. 2) SMART Goals: Report Info -> SMART acronym. Goal -> Organize/Inform. Viz Method -> An interactive five-part segmented component. Interaction -> Each letter (S, M, A, R, T) is a clickable button that reveals its meaning in a central display area. Justification -> This turns a static list into a mini-interactive tool, improving knowledge retention. 3) Mindful Pilates System: Report Info -> The core concepts of the system. Goal -> Organize/Show a process. Viz Method -> A circular flow diagram built with HTML/CSS and Tailwind. Interaction -> Each step in the cycle is highlighted on hover, reinforcing the continuous nature of the practice. Justification -> A diagram effectively communicates the cyclical relationship between Awareness, Understanding, Choice, and Adjustment in a way text alone cannot. -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
     <style>
         body {
             font-family: 'Noto Sans TC', sans-serif;
@@ -60,13 +56,15 @@
     <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
         <div class="container mx-auto px-6 py-3 flex justify-between items-center">
             <a href="#hero" class="text-xl font-bold text-[#6D5F57]">靜觀普拉提</a>
-            <nav class="hidden md:flex space-x-8">
+            <nav class="hidden md:flex space-x-8 items-center">
                 <a href="#about" class="nav-link text-gray-600">關於導師</a>
                 <a href="#philosophy" class="nav-link text-gray-600">核心理念</a>
                 <a href="#intro" class="nav-link text-gray-600">普拉提初探</a>
                 <a href="#practice" class="nav-link text-gray-600">練習體驗</a>
                 <a href="#integration" class="nav-link text-gray-600">融入生活</a>
                 <a href="#contact" class="nav-link text-gray-600">總結與聯繫</a>
+                <!-- Navigation Entry to Self-Test Page -->
+                <a href="test.html" class="bg-[#8C7B70] text-white px-4 py-2 rounded-lg hover:bg-[#6D5F57] transition-colors duration-300 text-sm font-medium">1分鐘身心壓力自測</a>
             </nav>
             <button id="mobile-menu-button" class="md:hidden">
                 <span class="text-2xl">☰</span>
@@ -79,6 +77,7 @@
             <a href="#practice" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">練習體驗</a>
             <a href="#integration" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">融入生活</a>
             <a href="#contact" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">總結與聯繫</a>
+            <a href="test.html" class="block py-2 px-6 text-[#8C7B70] font-bold hover:bg-gray-100">1分鐘身心壓力自測</a>
         </div>
     </header>
 
@@ -89,6 +88,13 @@
                 <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-wider leading-tight">靜觀普拉提</h1>
                 <p class="text-xl md:text-3xl mt-4 text-gray-200">修身．修心．探索無限可能</p>
                 <p class="mt-8 text-lg text-gray-100 max-w-2xl mx-auto">提升身心健康，從運動中看見全新的自己。</p>
+                
+                <!-- Hero Banner CTA to Self-Test -->
+                <div class="mt-8">
+                    <a href="test.html" class="inline-block bg-[#8C7B70] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#6D5F57] transition-colors duration-300 shadow-lg border border-white/20">
+                        🧪 進行 1 分鐘身心壓力與肌肉緊張自測
+                    </a>
+                </div>
             </div>
         </section>
 
@@ -181,6 +187,9 @@
                         <div class="bg-white p-6 rounded-lg border border-gray-200">
                              <p class="text-lg font-semibold text-gray-800">「大家是否經常感到肩頸背痛、腳痛、手痛，甚至全身痛或心痛？」</p>
                              <p class="mt-4 text-gray-600">透過探索日常姿勢、示範普拉提的正確姿勢，我們將引導您進行自我探索與調整，找到問題的根源。</p>
+                             <div class="mt-6 text-center">
+                                 <a href="test.html" class="inline-block bg-[#8C7B70] text-white px-6 py-2 rounded-md font-medium hover:bg-[#6D5F57] transition-colors">👉 立即評估您的肩頸與緊繃狀態</a>
+                             </div>
                         </div>
                     </div>
                     <div class="bg-[#FDFBF8] p-8 rounded-xl shadow-md">
@@ -241,10 +250,11 @@
                     「希望這次普拉提工作坊能為大家提供多樣方法，利用普拉提提升肌肉力量，改善姿勢，減輕身體痛症，同時修身修心，提升包容與自我探索能力，從運動中提升身心健康。」
                  </p>
                  <p class="mt-8 text-gray-600">感謝您的參與，我們深知「知易行難」，但每一步的覺察都是珍貴的開始。期待在未來的路上與您再會。</p>
-                 <div class="mt-12">
-                     <h3 class="text-xl font-semibold text-gray-800">有任何問題嗎？歡迎隨時提出。</h3>
-                     <p class="mt-4 text-gray-600">想了解更多資訊或報名未來的課程，請關注我們的 Facebook 專頁。</p>
-                     <a href="https://www.facebook.com/HealthBeautyWorkshop" target="_blank" rel="noopener noreferrer" class="mt-6 inline-block bg-[#8C7B70] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#6D5F57] transition-colors duration-300 shadow-md">
+                 <div class="mt-12 flex flex-col md:flex-row items-center justify-center gap-6">
+                     <a href="test.html" class="bg-[#8C7B70] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#6D5F57] transition-colors duration-300 shadow-md">
+                         進行 1 分鐘身心壓力自測
+                     </a>
+                     <a href="https://www.facebook.com/HealthBeautyWorkshop" target="_blank" rel="noopener noreferrer" class="bg-gray-100 text-[#6D5F57] border border-[#8C7B70] font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition-colors duration-300 shadow-md">
                          前往 Facebook
                      </a>
                  </div>
@@ -336,7 +346,7 @@
                     });
                 });
             });
-            tabButtons[0].click();
+            if (tabButtons.length > 0) tabButtons[0].click();
 
             const smartButtons = document.querySelectorAll('.smart-btn');
             const smartTitle = document.getElementById('smart-title');
@@ -360,9 +370,8 @@
                     smartDesc.textContent = smartData[smartKey].desc;
                 });
             });
-            smartButtons[0].click();
+            if (smartButtons.length > 0) smartButtons[0].click();
         });
     </script>
 </body>
 </html>
-
