@@ -1,4 +1,241 @@
-<section id="class-enrollment" class="py-20 md:py-28 bg-white section-fade-in">
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>靜觀普拉提｜香港身心運動與核心練習｜Ada Chaw</title>
+    <meta name="description" content="由資深伸展及普拉提教練、運動心理教練 Ada Chaw 主講。結合普拉提核心練習、呼吸調節與靜觀覺察，協助改善姿勢、紓緩肩頸背痛與壓力，建立可持續的身心健康習慣。">
+    <meta name="keywords" content="靜觀普拉提, 香港普拉提, 靜觀運動, 核心練習, 肩頸背痛, 身心健康, Ada Chaw, 運動心理教練">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="靜觀普拉提：修身．修心．探索無限可能｜Ada Chaw">
+    <meta property="og:description" content="透過呼吸、姿勢覺察與核心練習，在日常中培養不批判的自我覺察與身心平衡。立即進行 1 分鐘身心壓力自測。">
+    <meta property="og:url" content="https://healthbeautyworkshop-cpu.github.io/mindful-pilates/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2120&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+    <!-- Structured Data for SEO & GEO (AI Search) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "靜觀普拉提：修身．修心．探索無限可能",
+      "description": "結合普拉提核心訓練與靜觀覺察的身心健康課程與自我探索指南，由資深伸展及普拉提教練、運動心理教練 Ada Chaw 主講。",
+      "inLanguage": "zh-Hant",
+      "author": {
+        "@type": "Person",
+        "name": "Ada Chaw",
+        "jobTitle": "資深伸展及普拉提教練、運動心理教練"
+      }
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #FDFBF8;
+            color: #4A4A4A;
+        }
+        .nav-link.active {
+            color: #8C7B70;
+            font-weight: 500;
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #A9998E;
+        }
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .section-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .smart-btn.active {
+            background-color: #8C7B70;
+            color: #FFFFFF;
+            transform: scale(1.05);
+        }
+        .smart-btn {
+            transition: all 0.3s ease;
+        }
+        .flow-circle {
+            transition: all 0.3s ease;
+        }
+        .flow-circle:hover {
+            background-color: #A9998E;
+            color: #FFFFFF;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#hero" class="text-xl font-bold text-[#6D5F57]">靜觀普拉提</a>
+            <nav class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+                <a href="#about" class="nav-link text-gray-600">關於導師</a>
+                <a href="#philosophy" class="nav-link text-gray-600">核心理念</a>
+                <a href="#intro" class="nav-link text-gray-600">普拉提初探</a>
+                <a href="#practice" class="nav-link text-gray-600">練習體驗</a>
+                <a href="#class-enrollment" class="nav-link text-gray-600">靜觀運動班</a>
+                <a href="#integration" class="nav-link text-gray-600">融入生活</a>
+                <a href="#faq" class="nav-link text-gray-600">常見問題</a>
+                <a href="#contact" class="nav-link text-gray-600">總結與聯繫</a>
+                <a href="test.html" class="bg-[#8C7B70] text-white px-4 py-2 rounded-lg hover:bg-[#6D5F57] transition-colors duration-300 text-sm font-medium">1分鐘身心壓力自測</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden" aria-label="開啟選單">
+                <span class="text-2xl">☰</span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <a href="#about" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">關於導師</a>
+            <a href="#philosophy" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">核心理念</a>
+            <a href="#intro" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">普拉提初探</a>
+            <a href="#practice" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">練習體驗</a>
+            <a href="#class-enrollment" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">靜觀運動班</a>
+            <a href="#integration" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">融入生活</a>
+            <a href="#faq" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">常見問題</a>
+            <a href="#contact" class="block py-2 px-6 text-gray-600 hover:bg-gray-100">總結與聯繫</a>
+            <a href="test.html" class="block py-2 px-6 text-[#8C7B70] font-bold hover:bg-gray-100">1分鐘身心壓力自測</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="relative min-h-[60vh] md:min-h-[70vh] flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2120&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+            <div class="absolute inset-0 bg-black/35"></div>
+            <div class="relative z-10 p-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-wider leading-tight">靜觀普拉提</h1>
+                <p class="text-xl md:text-3xl mt-4 text-gray-200">修身．修心．探索無限可能</p>
+                <p class="mt-6 text-lg text-gray-100 max-w-2xl mx-auto">結合普拉提核心練習與靜觀覺察，協助香港都市人改善姿勢、紓緩肩頸背痛與壓力，從運動中看見全新的自己。</p>
+
+                <div class="mt-8">
+                    <a href="test.html" class="inline-block bg-[#8C7B70] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#6D5F57] transition-colors duration-300 shadow-lg border border-white/20">
+                        🧪 進行 1 分鐘身心壓力與肌肉緊張自測
+                    </a>
+                    <p class="mt-3 text-sm text-gray-200">完成 1 分鐘自測，初步了解目前肌肉緊繃與身心壓力狀態</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 md:py-28 section-fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">關於導師</h2>
+                    <p class="text-2xl mt-2 text-[#8C7B70]">Ada Chaw</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-lg">
+                    <p class="text-center text-lg text-gray-600 mb-8">此工作坊由資深伸展及普拉提教練、運動心理教練 Ada Chaw 主講。她將超過十五年的專業教學經驗與人生歷練結合，視教學為一種修煉，引導您透過身體覺察與呼吸練習，探索身心的平衡與更多可能。</p>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 text-lg">
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>資深伸展及普拉提教練</li>
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>運動心理教練資格</li>
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>超過 15 年專業教學經驗</li>
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>修煉謙卑、不批判的自我覺察</li>
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>深入理解身心，創造更多選擇</li>
+                        <li class="flex items-start"><span class="text-[#8C7B70] mr-3 mt-1">●</span>學會調整生活的節奏</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="philosophy" class="py-20 md:py-28 bg-white section-fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">核心理念</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">這些心語是 Ada 導師在教學與修煉路上的感悟，希望能為您的生活帶來啟發，引導您在運動中找到更深層的意義。</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-[#FDFBF8] p-6 rounded-xl shadow-md transform hover:-translate-y-2 transition-transform duration-300">
+                        <p class="text-lg text-gray-700">「世界不會因我而改變，唯有改變自己，才能創造出理想的世界。」</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-6 rounded-xl shadow-md transform hover:-translate-y-2 transition-transform duration-300">
+                        <p class="text-lg text-gray-700">「世界瞬息萬變，我們的身心亦時刻在變化中。」</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-6 rounded-xl shadow-md transform hover:-translate-y-2 transition-transform duration-300">
+                        <p class="text-lg text-gray-700">「健康並非單靠運動，而是運用多種運動創造理想健康狀態。」</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-6 rounded-xl shadow-md transform hover:-translate-y-2 transition-transform duration-300">
+                        <p class="text-lg text-gray-700">「動作本身不會讓我更結實或柔軟，用心完成每一個動作才是進步的關鍵。」</p>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-6 rounded-xl shadow-md transform hover:-translate-y-2 transition-transform duration-300">
+                        <p class="text-lg text-gray-700">「學習的收穫不在於老師教了多少，而在於我從中學到了多少。」</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro" class="py-20 md:py-28 section-fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">普拉提初探</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">靜觀普拉提是一種結合普拉提核心訓練與靜觀覺察的身心練習，重視呼吸配合、動作質素與當下身體感受。點擊下方標籤，探索普拉提的歷史、目標與益處。</p>
+                </div>
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex justify-center border-b border-gray-300 mb-8">
+                        <button data-tab="history" class="tab-btn px-6 py-3 text-lg font-medium border-b-2 border-transparent text-gray-500 hover:text-[#6D5F57]">歷史</button>
+                        <button data-tab="goals" class="tab-btn px-6 py-3 text-lg font-medium border-b-2 border-transparent text-gray-500 hover:text-[#6D5F57]">目標</button>
+                        <button data-tab="benefits" class="tab-btn px-6 py-3 text-lg font-medium border-b-2 border-transparent text-gray-500 hover:text-[#6D5F57]">益處</button>
+                    </div>
+                    <div id="tab-content" class="bg-white p-8 rounded-xl shadow-lg min-h-[200px]">
+                        <div id="history" class="tab-pane">
+                            <h3 class="text-2xl font-bold text-[#8C7B70] mb-4">普拉提的歷史</h3>
+                            <p class="text-gray-700">普拉提運動由德國的 Joseph Pilates 於二十世紀初創立。他結合了西方健身與東方哲學，創造出一套強調核心力量、身體控制與呼吸協調的獨特鍛鍊系統，最初用以協助受傷的士兵和舞蹈員進行復康訓練。</p>
+                        </div>
+                        <div id="goals" class="tab-pane hidden">
+                            <h3 class="text-2xl font-bold text-[#8C7B70] mb-4">鍛鍊目標</h3>
+                            <p class="text-gray-700">普拉提系統的目標在於提升全身肌肉的平衡與協調，特別是強化深層的核心肌群。練習時需注意動作的精準性、流暢度以及與呼吸的配合，追求質素而非數量，從而建立更強壯、更靈活的身體。</p>
+                        </div>
+                        <div id="benefits" class="tab-pane hidden">
+                            <h3 class="text-2xl font-bold text-[#8C7B70] mb-4">身心益處</h3>
+                            <p class="text-gray-700">練習普拉提不僅能改善姿勢、減輕背痛、雕塑線條，更能提升專注力與身體覺察力。它是一種身心合一的運動，幫助我們在動態中找到內在的平靜，釋放壓力和焦慮，達到全面的健康狀態。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="practice" class="py-20 md:py-28 bg-white section-fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">練習體驗</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">本節將引導您體驗靜觀普拉提的核心動作，從覺察日常姿勢開始，逐步進入基礎的核心練習，開啟一場身心對話。</p>
+                </div>
+                <div class="space-y-12 max-w-5xl mx-auto">
+                    <div class="bg-[#FDFBF8] p-8 rounded-xl shadow-md">
+                        <h3 class="text-2xl font-bold text-[#8C7B70] mb-4">暖身環節：開啟身心對話</h3>
+                        <p class="text-gray-700 mb-6">我們首先從感受日常站立與坐姿的肌肉運用開始，並透過靜觀分享，學習無批判的聆聽，建立正向溝通。這個環節旨在覺察日常姿勢與普拉提的連結。</p>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200">
+                            <p class="text-lg font-semibold text-gray-800">「大家是否經常感到肩頸背痛、腳痛、手痛，甚至全身痛或心痛？」</p>
+                            <p class="mt-4 text-gray-600">透過探索日常姿勢、示範普拉提的正確姿勢，我們將引導您進行自我探索與調整，找到問題的根源。</p>
+                            <div class="mt-6 text-center">
+                                <a href="test.html" class="inline-block bg-[#8C7B70] text-white px-6 py-2 rounded-md font-medium hover:bg-[#6D5F57] transition-colors">👉 立即評估您的肩頸與緊繃狀態</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-8 rounded-xl shadow-md">
+                        <h3 class="text-2xl font-bold text-[#8C7B70] mb-4">普拉提基礎練習：從呼吸到核心</h3>
+                        <p class="text-gray-700 mb-6">接下來，我們將進入實際的動作練習。每個動作都鼓勵您以自我探索的方式進行，專注於身體的感受。</p>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="p-4 bg-white rounded-lg border"><strong>呼吸調節：</strong>示範普拉提的橫膈膜呼吸法，為核心練習作好準備。</li>
+                            <li class="p-4 bg-white rounded-lg border"><strong>靜觀熱身：</strong>以原地踏步進行靜觀熱身，將注意力帶回當下。</li>
+                            <li class="p-4 bg-white rounded-lg border"><strong>核心練習：</strong>進行普拉提站立姿勢與脊椎捲動伸展，以及站立半蹲，鍛鍊下肢肌肉。</li>
+                            <li class="p-4 bg-white rounded-lg border"><strong>平板支撐：</strong>提供多款平板支撐選擇，讓您根據自身能力進行練習，並自行調節停止時間。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="class-enrollment" class="py-20 md:py-28 bg-[#FDFBF8] section-fade-in">
             <div class="container mx-auto px-6 max-w-6xl">
                 <div class="text-center mb-12">
                     <span class="inline-block bg-[#8C7B70]/15 text-[#6D5F57] text-sm font-medium px-4 py-1 rounded-full mb-3">Health Beauty Workshop・荃灣小班教學</span>
@@ -7,36 +244,42 @@
                 </div>
 
                 <!-- 1. 互動班別配對器 -->
-                <div class="bg-[#FDFBF8] rounded-2xl p-6 md:p-8 shadow-md border border-gray-100 mb-12">
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-md border border-gray-100 mb-12">
                     <h3 class="text-xl md:text-2xl font-bold text-[#6D5F57] mb-2">第一步：你現時最想改善邊一項？（點擊互動配對）</h3>
                     <p class="text-sm text-gray-600 mb-6">唔使逐段睇晒長文，撳下面選項即可睇到建議練習方向同埋一鍵查詢訊息。</p>
 
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                        <button type="button" data-match="posture" class="match-btn text-left p-5 rounded-xl bg-white border-2 border-[#8C7B70] shadow-sm transition">
-                            <div class="font-bold text-lg text-[#6D5F57]">🧘‍♀️ 肩頸背痛・寒背姿勢</div>
-                            <p class="text-sm text-gray-600 mt-1">長期對電腦／低頭、覺得肩頸緊繃或想改善體態線條</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+                        <button type="button" data-match="posture" class="match-btn h-full flex flex-col justify-between text-left p-5 rounded-xl bg-[#FDFBF8] border-2 border-[#8C7B70] shadow-sm transition">
+                            <div>
+                                <div class="font-bold text-lg text-[#6D5F57]">🧘‍♀️ 肩頸背痛・寒背姿勢</div>
+                                <p class="text-sm text-gray-600 mt-2 leading-relaxed">長期對電腦或低頭、覺得肩頸緊繃，想改善體態與姿勢。</p>
+                            </div>
                         </button>
-                        <button type="button" data-match="unwind" class="match-btn text-left p-5 rounded-xl bg-white border border-gray-200 hover:border-[#8C7B70] transition">
-                            <div class="font-bold text-lg text-[#6D5F57]">🌿 壓力大・想放慢身心</div>
-                            <p class="text-sm text-gray-600 mt-1">希望透過呼吸、靜觀覺察與溫和伸展釋放日常疲憊</p>
+                        <button type="button" data-match="unwind" class="match-btn h-full flex flex-col justify-between text-left p-5 rounded-xl bg-[#FDFBF8] border border-gray-200 hover:border-[#8C7B70] transition">
+                            <div>
+                                <div class="font-bold text-lg text-[#6D5F57]">🌿 壓力大・想放慢身心</div>
+                                <p class="text-sm text-gray-600 mt-2 leading-relaxed">希望透過呼吸、靜觀覺察與溫和伸展釋放日常疲憊。</p>
+                            </div>
                         </button>
-                        <button type="button" data-match="core-stretch" class="match-btn text-left p-5 rounded-xl bg-white border border-gray-200 hover:border-[#8C7B70] transition">
-                            <div class="font-bold text-lg text-[#6D5F57]">✨ 核心力量・多元體驗</div>
-                            <p class="text-sm text-gray-600 mt-1">想強化核心、提升柔韌度或體驗滾筒／懸吊伸展等項目</p>
+                        <button type="button" data-match="core-stretch" class="match-btn h-full flex flex-col justify-between text-left p-5 rounded-xl bg-[#FDFBF8] border border-gray-200 hover:border-[#8C7B70] transition">
+                            <div>
+                                <div class="font-bold text-lg text-[#6D5F57]">✨ 核心力量・多元體驗</div>
+                                <p class="text-sm text-gray-600 mt-2 leading-relaxed">想強化核心、提升柔韌度，或體驗滾筒與懸吊伸展項目。</p>
+                            </div>
                         </button>
                     </div>
 
-                    <div id="match-result" class="bg-white rounded-xl p-6 border border-gray-200 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-                        <div class="space-y-2">
+                    <div id="match-result" class="bg-[#FDFBF8] rounded-xl p-6 border border-gray-200 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                        <div class="space-y-2 max-w-3xl">
                             <div id="match-badge" class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-[#8C7B70]/15 text-[#6D5F57]">推薦方向：姿勢覺察 ＋ 核心與筋膜放鬆</div>
                             <h4 id="match-title" class="text-xl font-bold text-[#4A4A4A]">適合由「呼吸與姿勢覺察」配合「普拉提／滾筒伸展」起步</h4>
                             <p id="match-desc" class="text-sm text-gray-600 leading-relaxed">每班最多 6 人，導師會按你當日身體緊繃程度調整動作幅度，亦歡迎先做 1 分鐘身心壓力自測了解自己狀態。</p>
                         </div>
-                        <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
-                            <a id="match-wa-link" href="https://wa.me/85253462688?text=%E4%BD%A0%E5%A5%BD%EF%BC%8CAda%20%E5%B0%8E%E5%B8%AB%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E9%9D%9C%E8%A7%80%E9%81%8B%E5%8B%95%E7%8F%AD%E7%B3%BB%E5%88%97%EF%BC%88%E8%82%A9%E9%A0%B8%E8%83%8C%E7%97%9B%E4%B8%8E%E5%A7%BF%E6%85%8B%E6%96%B9%E5%90%91%EF%BC%89%E5%90%84%E7%8F%AD%E5%A0%82%E6%9C%89%E5%94%94%E5%9C%94%E5%8F%8A%E5%A6%82%E4%BD%95%E5%A0%B1%E5%90%8D%E3%80%82" target="_blank" rel="noopener noreferrer" class="text-center bg-[#8C7B70] hover:bg-[#6D5F57] text-white font-bold py-3 px-6 rounded-lg transition shadow">
+                        <div class="flex flex-col sm:flex-row lg:flex-col gap-3.5 shrink-0">
+                            <a id="match-wa-link" href="https://wa.me/85253462688?text=%E4%BD%A0%E5%A5%BD%EF%BC%8CAda%20%E5%B0%8E%E5%B8%AB%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E9%9D%9C%E8%A7%80%E9%81%8B%E5%8B%95%E7%8F%AD%E7%B3%BB%E5%88%97%EF%BC%88%E8%82%A9%E9%A0%B8%E8%83%8C%E7%97%9B%E4%B8%8E%E5%A7%BF%E6%85%A8%E6%96%B9%E5%90%91%EF%BC%89%E5%90%84%E7%8F%AD%E5%A0%82%E6%9C%89%E5%94%94%E5%9C%94%E5%8F%8A%E5%A6%82%E4%BD%95%E5%A0%B1%E5%90%8D%E3%80%82" target="_blank" rel="noopener noreferrer" class="text-center bg-[#8C7B70] hover:bg-[#6D5F57] text-white font-bold py-3 px-6 rounded-lg transition shadow">
                                 💬 WhatsApp 查詢此方向班期
                             </a>
-                            <a href="test.html" class="text-center bg-[#FDFBF8] hover:bg-gray-100 text-[#6D5F57] border border-[#8C7B70] font-medium py-2.5 px-5 rounded-lg text-sm transition">
+                            <a href="test.html" class="text-center bg-white hover:bg-gray-100 text-[#6D5F57] border border-[#8C7B70] font-medium py-2.5 px-5 rounded-lg text-sm transition">
                                 先做 1 分鐘身心自測
                             </a>
                         </div>
@@ -45,18 +288,17 @@
 
                 <!-- 2. 視覺畫面與翻頁書雙欄展示 -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                    <!-- 左欄：視覺情境卡 + 翻頁書 -->
                     <div class="lg:col-span-8 space-y-6">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div class="rounded-xl overflow-hidden shadow-sm border border-gray-100 bg-[#FDFBF8]">
-                                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop" alt="柔和光線下的身心伸展與核心練習空間" class="w-full h-44 object-cover">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="rounded-xl overflow-hidden shadow-sm border border-gray-100 bg-white">
+                                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop" alt="柔和光線下的身心伸展與核心練習空間" class="w-full h-48 object-cover object-top">
                                 <div class="p-4">
                                     <p class="font-bold text-[#6D5F57] text-sm">溫和節奏・不鬥快不硬撐</p>
                                     <p class="text-xs text-gray-600 mt-1">在呼吸與身體覺察中逐步建立力量與柔軟度。</p>
                                 </div>
                             </div>
-                            <div class="rounded-xl overflow-hidden shadow-sm border border-gray-100 bg-[#FDFBF8]">
-                                <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=1200&auto=format&fit=crop" alt="安靜放鬆的靜觀與伸展練習氛圍" class="w-full h-44 object-cover">
+                            <div class="rounded-xl overflow-hidden shadow-sm border border-gray-100 bg-white">
+                                <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=1200&auto=format&fit=crop" alt="安靜放鬆的靜觀與伸展練習氛圍" class="w-full h-48 object-cover object-top">
                                 <div class="p-4">
                                     <p class="font-bold text-[#6D5F57] text-sm">荃灣小班精細指導（最多 6 人）</p>
                                     <p class="text-xs text-gray-600 mt-1">兼顧個人動作細節與身心狀態，新手亦容易跟上。</p>
@@ -64,7 +306,7 @@
                             </div>
                         </div>
 
-                        <div class="bg-[#FDFBF8] rounded-2xl p-5 border border-gray-200 shadow-sm">
+                        <div class="bg-white rounded-2xl p-5 md:p-6 border border-gray-200 shadow-sm">
                             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
                                 <div>
                                     <h3 class="text-xl font-bold text-[#6D5F57]">Health Beauty Workshop 靜觀運動項目翻頁書</h3>
@@ -88,8 +330,7 @@
                         </div>
                     </div>
 
-                    <!-- 右欄：報名重點、QR Code 與直接聯絡 -->
-                    <div class="lg:col-span-4 bg-[#FDFBF8] rounded-2xl p-6 md:p-7 shadow-md border border-gray-100 space-y-6">
+                    <div class="lg:col-span-4 bg-white rounded-2xl p-6 md:p-7 shadow-md border border-gray-100 space-y-6">
                         <div>
                             <h3 class="text-xl font-bold text-[#6D5F57] mb-3">報名與上堂安心重點</h3>
                             <ul class="space-y-2.5 text-sm text-gray-700">
@@ -100,8 +341,8 @@
                             </ul>
                         </div>
 
-                        <div class="bg-white rounded-xl p-4 border border-gray-200 flex items-center gap-4">
-                            <img src="HBW2027 J_M.png" alt="Health Beauty Workshop 靜觀運動翻頁書 QR Code" class="w-20 h-20 object-contain rounded-lg border border-gray-100 shrink-0">
+                        <div class="bg-[#FDFBF8] rounded-xl p-4 border border-gray-200 flex items-center gap-4">
+                            <img src="HBW2027 J_M.png" alt="Health Beauty Workshop 靜觀運動翻頁書 QR Code" class="w-20 h-20 object-contain rounded-lg border border-gray-100 bg-white p-1 shrink-0">
                             <div class="text-xs text-gray-600 space-y-1">
                                 <p class="font-bold text-[#6D5F57]">翻頁書 QR Code</p>
                                 <p>方便用手機掃碼收藏或分享畀朋友一齊睇。</p>
@@ -109,7 +350,7 @@
                         </div>
 
                         <div class="space-y-3 pt-1">
-                            <a href="https://wa.me/85253462688?text=%E4%BD%A0%E5%A5%BD%EF%BC%8CAda%20%E5%B0%8E%E5%B8%AB%EF%BC%8C%E6%88%91%E6%83%B3%E6%A5%AD%E5%A0%B1%E5%90%8D%E6%88%96%E6%9F%A5%E8%A9%A2%20Health%20Beauty%20Workshop%20%E9%9D%9C%E8%A7%80%E9%81%8B%E5%8B%95%E7%8F%AD%E7%B3%BB%E5%88%97%E3%80%82" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-[#8C7B70] hover:bg-[#6D5F57] text-white font-bold py-3.5 px-6 rounded-xl transition shadow">
+                            <a href="https://wa.me/85253462688?text=%E4%BD%A0%E5%A5%BD%EF%BC%8CAda%20%E5%B0%8E%E5%B8%AB%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%A0%B1%E5%90%8D%20Health%20Beauty%20Workshop%20%E9%9D%9C%E8%A7%80%E9%81%8B%E5%8B%95%E7%8F%AD%E7%B3%BB%E5%88%97%E3%80%82" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-[#8C7B70] hover:bg-[#6D5F57] text-white font-bold py-3.5 px-6 rounded-xl transition shadow">
                                 📲 立即 WhatsApp 報名／查詢
                             </a>
                             <p class="text-center text-xs text-gray-500">WhatsApp：5346 2688｜IG / FB：@healthbeautyworkshop</p>
@@ -119,8 +360,202 @@
             </div>
         </section>
 
-        <script>
-        (function () {
+        <section id="integration" class="py-20 md:py-28 bg-white section-fade-in">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">將運動融入生活</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">學習運動技巧只是第一步，更重要的是如何將其融入日常生活，並建立一個可持續的健康習慣。以下兩個工具將幫助您達成目標。</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="bg-[#FDFBF8] p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-[#8C7B70] mb-6 text-center">設定 SMART 目標</h3>
+                        <p class="text-gray-600 text-center mb-8">使用 SMART 原則，您可以設定清晰、可達成的運動目標，讓進步變得可見且更具動力。</p>
+                        <div class="flex justify-center space-x-2 md:space-x-4 mb-6">
+                            <button data-smart="s" class="smart-btn w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-200 text-xl md:text-2xl font-bold text-gray-600 flex items-center justify-center">S</button>
+                            <button data-smart="m" class="smart-btn w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-200 text-xl md:text-2xl font-bold text-gray-600 flex items-center justify-center">M</button>
+                            <button data-smart="a" class="smart-btn w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-200 text-xl md:text-2xl font-bold text-gray-600 flex items-center justify-center">A</button>
+                            <button data-smart="r" class="smart-btn w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-200 text-xl md:text-2xl font-bold text-gray-600 flex items-center justify-center">R</button>
+                            <button data-smart="t" class="smart-btn w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-200 text-xl md:text-2xl font-bold text-gray-600 flex items-center justify-center">T</button>
+                        </div>
+                        <div id="smart-content" class="text-center bg-white p-6 rounded-lg min-h-[120px] flex flex-col justify-center border border-gray-100">
+                            <h4 id="smart-title" class="text-xl font-bold text-[#6D5F57]">Specific (具體)</h4>
+                            <p id="smart-desc" class="text-gray-700 mt-2">目標清晰明確</p>
+                        </div>
+                        <ul class="mt-6 text-sm text-gray-600 space-y-1 text-left bg-white/80 p-4 rounded-lg border border-gray-100">
+                            <li><strong>S (Specific)：</strong>目標清晰明確</li>
+                            <li><strong>M (Measurable)：</strong>進度可被量化</li>
+                            <li><strong>A (Achievable)：</strong>目標是可達成的</li>
+                            <li><strong>R (Relevant)：</strong>目標與個人需求相關</li>
+                            <li><strong>T (Time-bound)：</strong>設定完成目標的期限</li>
+                        </ul>
+                    </div>
+                    <div class="bg-[#FDFBF8] p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-[#8C7B70] mb-6 text-center">靜觀普拉提系統</h3>
+                        <p class="text-gray-600 text-center mb-8">這是一個持續修煉的循環，從覺察開始，最終學會感恩身心的每一個微小進步。</p>
+                        <div class="relative w-full aspect-square max-w-sm mx-auto">
+                            <div class="flow-circle absolute top-[50%] left-0 -translate-y-1/2 w-24 h-24 md:w-28 md:h-28 bg-white rounded-full flex flex-col items-center justify-center text-center p-2 shadow-md"><strong>覺察</strong><span class="text-xs mt-1">當下呼吸與動作</span></div>
+                            <div class="flow-circle absolute top-0 left-1/2 -translate-x-1/2 w-24 h-24 md:w-28 md:h-28 bg-white rounded-full flex flex-col items-center justify-center text-center p-2 shadow-md"><strong>了解</strong><span class="text-xs mt-1">選擇學習方式</span></div>
+                            <div class="flow-circle absolute top-[50%] right-0 -translate-y-1/2 w-24 h-24 md:w-28 md:h-28 bg-white rounded-full flex flex-col items-center justify-center text-center p-2 shadow-md"><strong>選擇</strong><span class="text-xs mt-1">不同的學習方式</span></div>
+                            <div class="flow-circle absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-24 md:w-28 md:h-28 bg-white rounded-full flex flex-col items-center justify-center text-center p-2 shadow-md"><strong>調節</strong><span class="text-xs mt-1">日常自我調節</span></div>
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 md:w-28 md:h-28 bg-[#8C7B70] text-white rounded-full flex flex-col items-center justify-center text-center p-2 shadow-inner"><strong>感恩</strong><span class="text-xs mt-1">對身心的小進步</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20 md:py-28 bg-[#FDFBF8] section-fade-in">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">常見問題</h2>
+                    <p class="mt-4 text-lg text-gray-600">解答初學或對靜觀普拉提感興趣朋友最常問嘅問題。</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <h3 class="text-xl font-bold text-[#6D5F57] mb-2">靜觀普拉提同一般普拉提有咩分別？</h3>
+                        <p class="text-gray-700">一般普拉提側重核心肌群訓練、姿態控制與動作精準度；靜觀普拉提在此基礎上加入「靜觀覺察」，引導練習者留意當下呼吸、肌肉緊繃程度與情緒反應，避免盲目追求動作數量或過度用力。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <h3 class="text-xl font-bold text-[#6D5F57] mb-2">完全冇運動底子或成日肩頸痛啱唔啱參加？</h3>
+                        <p class="text-gray-700">適合。課程與練習由呼吸調節、日常姿勢覺察同基礎核心動作開始，可按個人身體狀況調整幅度與節奏；建議先做「1 分鐘身心壓力與肌肉緊張自測」，再按自身需要選擇合適練習。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <h3 class="text-xl font-bold text-[#6D5F57] mb-2">平日可以點樣將靜觀普拉提融入生活？</h3>
+                        <p class="text-gray-700">可以由每日幾分鐘橫膈膜呼吸、坐姿或站姿肩頸覺察開始，配合 SMART 目標設定細微而可持續嘅練習習慣，逐步建立身心平衡。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 md:py-28 bg-white section-fade-in">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#6D5F57]">總結與心之所向</h2>
+                <p class="mt-6 text-lg text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                    「希望這次普拉提工作坊能為大家提供多樣方法，利用普拉提提升肌肉力量，改善姿勢，減輕身體痛症，同時修身修心，提升包容與自我探索能力，從運動中提升身心健康。」
+                </p>
+                <p class="mt-8 text-gray-600">感謝您的參與，我們深知「知易行難」，但每一步的覺察都是珍貴的開始。期待在未來的路上與您再會。</p>
+                <div class="mt-12 flex flex-col md:flex-row items-center justify-center gap-6">
+                    <a href="test.html" class="bg-[#8C7B70] text-white font-bold py-3 px-8 rounded-lg text-lg hover:bg-[#6D5F57] transition-colors duration-300 shadow-md">
+                        進行 1 分鐘身心壓力自測
+                    </a>
+                    <a href="https://www.facebook.com/HealthBeautyWorkshop" target="_blank" rel="noopener noreferrer" class="bg-gray-100 text-[#6D5F57] border border-[#8C7B70] font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition-colors duration-300 shadow-md">
+                        前往 Facebook 了解更多
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#FDFBF8] border-t border-gray-200">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 靜觀普拉提工作坊. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('main section');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.3
+            };
+
+            const sectionObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                sectionObserver.observe(section);
+            });
+
+            const fadeInObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.section-fade-in').forEach(section => {
+                fadeInObserver.observe(section);
+            });
+
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const tab = button.dataset.tab;
+
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('border-[#8C7B70]', 'text-[#6D5F57]');
+                        btn.classList.add('border-transparent', 'text-gray-500');
+                    });
+                    button.classList.add('border-[#8C7B70]', 'text-[#6D5F57]');
+                    button.classList.remove('border-transparent', 'text-gray-500');
+
+                    tabPanes.forEach(pane => {
+                        if (pane.id === tab) {
+                            pane.classList.remove('hidden');
+                        } else {
+                            pane.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+            if (tabButtons.length > 0) tabButtons[0].click();
+
+            const smartButtons = document.querySelectorAll('.smart-btn');
+            const smartTitle = document.getElementById('smart-title');
+            const smartDesc = document.getElementById('smart-desc');
+            const smartData = {
+                s: { title: 'Specific (具體)', desc: '目標清晰明確' },
+                m: { title: 'Measurable (可衡量)', desc: '進度可被量化' },
+                a: { title: 'Achievable (可實現)', desc: '目標是可達成的' },
+                r: { title: 'Relevant (相關性)', desc: '目標與個人需求相關' },
+                t: { title: 'Time-bound (時效性)', desc: '設定完成目標的期限' }
+            };
+
+            smartButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const smartKey = button.dataset.smart;
+
+                    smartButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+
+                    smartTitle.textContent = smartData[smartKey].title;
+                    smartDesc.textContent = smartData[smartKey].desc;
+                });
+            });
+            if (smartButtons.length > 0) smartButtons[0].click();
+
             const matchConfigs = {
                 posture: {
                     badge: '推薦方向：姿勢覺察 ＋ 核心與筋膜放鬆',
@@ -142,32 +577,34 @@
                 }
             };
 
-            const buttons = document.querySelectorAll('.match-btn');
-            const badgeEl = document.getElementById('match-badge');
-            const titleEl = document.getElementById('match-title');
-            const descEl = document.getElementById('match-desc');
-            const waLinkEl = document.getElementById('match-wa-link');
+            const matchButtons = document.querySelectorAll('.match-btn');
+            const matchBadge = document.getElementById('match-badge');
+            const matchTitle = document.getElementById('match-title');
+            const matchDesc = document.getElementById('match-desc');
+            const matchWaLink = document.getElementById('match-wa-link');
 
-            buttons.forEach((btn) => {
+            matchButtons.forEach((btn) => {
                 btn.addEventListener('click', () => {
                     const key = btn.getAttribute('data-match');
                     const cfg = matchConfigs[key];
                     if (!cfg) return;
 
-                    buttons.forEach((b) => {
+                    matchButtons.forEach((b) => {
                         b.classList.remove('border-2', 'border-[#8C7B70]', 'shadow-sm');
                         b.classList.add('border', 'border-gray-200');
                     });
                     btn.classList.remove('border', 'border-gray-200');
                     btn.classList.add('border-2', 'border-[#8C7B70]', 'shadow-sm');
 
-                    if (badgeEl) badgeEl.textContent = cfg.badge;
-                    if (titleEl) titleEl.textContent = cfg.title;
-                    if (descEl) descEl.textContent = cfg.desc;
-                    if (waLinkEl) {
-                        waLinkEl.href = 'https://wa.me/85253462688?text=' + encodeURIComponent(cfg.waText);
+                    if (matchBadge) matchBadge.textContent = cfg.badge;
+                    if (matchTitle) matchTitle.textContent = cfg.title;
+                    if (matchDesc) matchDesc.textContent = cfg.desc;
+                    if (matchWaLink) {
+                        matchWaLink.href = 'https://wa.me/85253462688?text=' + encodeURIComponent(cfg.waText);
                     }
                 });
             });
-        })();
-        </script>
+        });
+    </script>
+</body>
+</html>
